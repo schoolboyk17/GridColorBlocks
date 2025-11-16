@@ -1,0 +1,81 @@
+html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100%;
+    height: 75%;
+    color: white;
+    text-align: center;
+}
+
+.colour {
+    border: black 2px solid;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+#myContainer {
+    width: 100%;
+    height: 85%;
+    display: grid;
+    grid-gap: 3px;
+    grid-template-columns: 1.4fr 0.7fr 1fr;
+    grid-template-rows: 0.95fr 1.25fr 0.75fr 1fr;
+    grid-template-areas: 
+        "rd ora ylw"
+        "grn grn blu"
+        "ind vio vio"
+        "blk blk blk"
+        ;
+}
+
+#red {
+    background-color: red;
+    grid-area: rd;
+}
+
+#orange {
+    background-color: orange;
+    grid-area: ora;
+}
+
+#blue {
+    background-color: blue;
+    grid-area: blu;
+}
+
+#black {
+    
+    background-color: black;
+    grid-area: blk;
+}
+
+#yellow {
+    background-color: yellow;
+    grid-area: ylw;
+}
+
+#green {
+    background-color: greenyellow;
+    grid-area: grn;
+}
+
+#indigo {
+    background-color: indigo;
+    grid-area: ind;
+}
+
+#violet {
+    background-color: violet;
+    grid-area: vio;
+}
+
+.container {
+    width: 95%;
+    height: 95%;
+}
